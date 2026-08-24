@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Build output
+build/
+*.app
+
+# Xcode / Swift
+DerivedData/
+*.xcuserstate
+.swiftpm/
+
+# Editor
+.idea/
+.vscode/
