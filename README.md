@@ -9,6 +9,16 @@ The device agent (a launchd service running `desktop-commander remote
 filesystem and shell from the web. RDC Control gives you a clean on/off switch
 in the menu bar plus live status.
 
+## Preview
+
+Menu-bar status icon (with the green dot when the service is running):
+
+![Menu bar icon](assets/menubar-status.png)
+
+Dropdown menu (actual capture):
+
+![Menu dropdown](assets/menu-dropdown.png)
+
 ## Features
 
 - **Menu-bar status** — green/red dot shows whether the service is running;
